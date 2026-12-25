@@ -1,0 +1,175 @@
+    <!-- Geometric Low-Poly Gazelle Mascot (Exact Match to Reference Artwork) -->
+    <div class="gazelle-container" style="width: 175px; height: 185px; margin: -15px auto 12px; position: relative; overflow: visible;">
+      <svg class="gazelle-svg" viewBox="0 0 240 240" xmlns="http://w3.org" style="overflow: visible;">
+        <defs>
+          <!-- Soft Warm Glow -->
+          <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+            <feGaussianBlur stdDeviation="2.5" result="blur" />
+            <feComposite in="SourceGraphic" in2="blur" operator="over" />
+          </filter>
+          <!-- Eye Clip Paths for Natural Blinking -->
+          <clipPath id="leftEyeClip">
+            <ellipse cx="96" cy="134" rx="14" ry="15" />
+          </clipPath>
+          <clipPath id="rightEyeClip">
+            <ellipse cx="148" cy="132" rx="13" ry="14" />
+          </clipPath>
+        </defs>
+
+        <!-- Left Ear (Outer & Inner Low-Poly Facets) -->
+        <g class="ear-left">
+          <polygon points="82,92 32,48 54,104" fill="#3B2316" />
+          <polygon points="82,92 32,48 76,74" fill="#6E4228" />
+          <polygon points="76,74 32,48 52,66" fill="#A6754B" />
+          <!-- Inner Ear Pinkish/Ivory Facets -->
+          <polygon points="78,88 46,60 66,86" fill="#D9B3A3" />
+          <polygon points="76,78 46,60 68,74" fill="#E8CFC3" />
+          <polygon points="66,86 46,60 56,94" fill="#B88776" />
+        </g>
+
+        <!-- Right Ear (Outer & Inner Low-Poly Facets) -->
+        <g class="ear-right">
+          <polygon points="156,88 206,36 188,96" fill="#3B2316" />
+          <polygon points="156,88 206,36 162,70" fill="#5C3620" />
+          <polygon points="162,70 206,36 184,56" fill="#8C5836" />
+          <!-- Inner Ear Facets -->
+          <polygon points="160,84 194,48 172,82" fill="#E6C9BC" />
+          <polygon points="162,74 194,48 170,68" fill="#F2DFD5" />
+          <polygon points="172,82 194,48 182,88" fill="#C29180" />
+        </g>
+
+        <!-- Neck (Geometric Facets) -->
+        <g class="neck">
+          <polygon points="88,168 68,232 108,232" fill="#7D4C2D" />
+          <polygon points="88,168 108,232 124,182" fill="#A6754B" class="shimmer-facet" />
+          <polygon points="124,182 108,232 146,232" fill="#5C3620" />
+          <polygon points="124,182 146,232 152,175" fill="#C69C72" />
+          <polygon points="88,168 68,232 56,210" fill="#4A2B18" />
+        </g>
+
+        <!-- Head Base & Forehead Low-Poly Triangles -->
+        <g class="head-facets">
+          <!-- Forehead Crown -->
+          <polygon points="120,76 82,92 102,108" fill="#8C5836" />
+          <polygon points="120,76 156,88 138,108" fill="#6E4228" />
+          <polygon points="120,76 102,108 138,108" fill="#B58256" class="shimmer-facet" />
+          
+          <!-- Bridge of Nose -->
+          <polygon points="102,108 138,108 122,138" fill="#9E6A40" />
+          <polygon points="102,108 122,138 112,148" fill="#C69C72" />
+          <polygon points="138,108 122,138 134,148" fill="#7D4C2D" />
+
+          <!-- Cheeks -->
+          <polygon points="82,92 102,108 80,136" fill="#6E4228" />
+          <polygon points="80,136 102,108 112,148" fill="#D4AE87" />
+          <polygon points="80,136 112,148 92,168" fill="#E8D5BE" />
+
+          <polygon points="156,88 138,108 164,132" fill="#5C3620" />
+          <polygon points="164,132 138,108 134,148" fill="#B58256" />
+          <polygon points="164,132 134,148 152,164" fill="#DEC5A8" />
+
+          <!-- Muzzle & Ivory Chin -->
+          <polygon points="112,148 134,148 124,166" fill="#F2E6D8" />
+          <polygon points="92,168 112,148 124,166" fill="#FAF3EB" />
+          <polygon points="152,164 134,148 124,166" fill="#E3D2BE" />
+          <polygon points="92,168 124,166 122,182" fill="#D9C3AA" />
+          <polygon points="152,164 124,166 122,182" fill="#B89B7E" />
+
+          <!-- Dark Cute Nose -->
+          <polygon points="117,158 131,158 124,167" fill="#1F1613" />
+          <polygon points="119,158 129,158 124,161" fill="#594740" />
+        </g>
+
+        <!-- LEFT EYE (Detailed Iris, Double Sparkle & Protruding Lashes) -->
+        <g class="eye-group-left">
+          <!-- Eye Socket Shadow -->
+          <ellipse cx="96" cy="134" rx="15.5" ry="16.5" fill="#2B180E" />
+          <!-- Eyeball Content Clipped -->
+          <g clip-path="url(#leftEyeClip)">
+            <!-- Sclera -->
+            <ellipse cx="96" cy="134" rx="14" ry="15" fill="#F7EFE6" />
+            <!-- Warm Amber/Honey Iris -->
+            <circle cx="98" cy="134" r="11.5" fill="#6E3B1E" />
+            <circle cx="98" cy="135" r="9.5" fill="#9C5A2B" />
+            <!-- Deep Pupil -->
+            <circle cx="98.5" cy="134" r="6" fill="#120B08" />
+            <!-- Signature Double White Eye Sparkles -->
+            <circle cx="94" cy="129" r="3.2" fill="#FFFFFF" filter="url(#softGlow)" />
+            <circle cx="102" cy="138" r="1.5" fill="#FFFFFF" opacity="0.9" />
+            <!-- Animated Upper Eyelid (Blinking) -->
+            <rect class="gazelle-eyelid-top" x="78" y="116" width="36" height="20" fill="#7D4C2D" />
+            <!-- Animated Lower Eyelid -->
+            <rect class="gazelle-eyelid-bottom" x="78" y="135" width="36" height="18" fill="#C69C72" />
+          </g>
+          <!-- Upper Lash Line & Dramatic Outward Lashes (Extending Outside!) -->
+          <path d="M 81,130 Q 95,116 110,131" fill="none" stroke="#140C08" stroke-width="2.8" stroke-linecap="round" />
+          <!-- Protruding Eyelashes -->
+          <path class="lash-left" d="M 82,129 Q 72,122 66,115" fill="none" stroke="#140C08" stroke-width="2.2" stroke-linecap="round" />
+          <path class="lash-left" d="M 85,125 Q 76,116 72,109" fill="none" stroke="#140C08" stroke-width="1.9" stroke-linecap="round" />
+          <path class="lash-left" d="M 89,122 Q 82,113 79,107" fill="none" stroke="#140C08" stroke-width="1.6" stroke-linecap="round" />
+          <!-- Delicate Eyebrow Ridge -->
+          <path d="M 80,115 Q 96,106 108,118" fill="none" stroke="#F2E6D8" stroke-width="2.2" stroke-linecap="round" opacity="0.85" />
+        </g>
+
+        <!-- RIGHT EYE (Detailed Iris, Double Sparkle & Protruding Lashes) -->
+        <g class="eye-group-right">
+          <!-- Eye Socket Shadow -->
+          <ellipse cx="148" cy="132" rx="14.5" ry="15.5" fill="#2B180E" />
+          <!-- Eyeball Content Clipped -->
+          <g clip-path="url(#rightEyeClip)">
+            <!-- Sclera -->
+            <ellipse cx="148" cy="132" rx="13" ry="14" fill="#F7EFE6" />
+            <!-- Warm Amber/Honey Iris -->
+            <circle cx="146" cy="132" r="10.8" fill="#6E3B1E" />
+            <circle cx="146" cy="133" r="8.8" fill="#9C5A2B" />
+            <!-- Deep Pupil -->
+            <circle cx="145.5" cy="132" r="5.5" fill="#120B08" />
+            <!-- Signature Double White Eye Sparkles -->
+            <circle cx="142" cy="127" r="3" fill="#FFFFFF" filter="url(#softGlow)" />
+            <circle cx="149" cy="136" r="1.4" fill="#FFFFFF" opacity="0.9" />
+            <!-- Animated Upper Eyelid (Blinking) -->
+            <rect class="gazelle-eyelid-top" x="130" y="114" width="36" height="20" fill="#6E4228" />
+            <!-- Animated Lower Eyelid -->
+            <rect class="gazelle-eyelid-bottom" x="130" y="133" width="36" height="18" fill="#B58256" />
+          </g>
+          <!-- Upper Lash Line & Dramatic Outward Lashes (Extending Outside!) -->
+          <path d="M 134,129 Q 148,114 162,128" fill="none" stroke="#140C08" stroke-width="2.8" stroke-linecap="round" />
+          <!-- Protruding Eyelashes -->
+          <path class="lash-right" d="M 161,127 Q 171,120 177,113" fill="none" stroke="#140C08" stroke-width="2.2" stroke-linecap="round" />
+          <path class="lash-right" d="M 158,123 Q 167,114 171,107" fill="none" stroke="#140C08" stroke-width="1.9" stroke-linecap="round" />
+          <path class="lash-right" d="M 154,120 Q 161,111 164,105" fill="none" stroke="#140C08" stroke-width="1.6" stroke-linecap="round" />
+          <!-- Delicate Eyebrow Ridge -->
+          <path d="M 136,116 Q 148,105 163,114" fill="none" stroke="#F2E6D8" stroke-width="2.2" stroke-linecap="round" opacity="0.85" />
+        </g>
+      </svg>
+
+      <style>
+        /* Smooth Realistic Blinking (Top & Bottom Eyelids Meet) */
+        .gazelle-eyelid-top {
+          transform-origin: center top;
+          animation: blinkTop 4.8s infinite ease-in-out;
+        }
+        .gazelle-eyelid-bottom {
+          transform-origin: center bottom;
+          animation: blinkBottom 4.8s infinite ease-in-out;
+        }
+        .lash-left, .lash-right {
+          transform-origin: center;
+          animation: lashDip 4.8s infinite ease-in-out;
+        }
+
+        @keyframes blinkTop {
+          0%, 88%, 94%, 100% { transform: scaleY(0); }
+          91%, 97% { transform: scaleY(1); }
+        }
+        @keyframes blinkBottom {
+          0%, 88%, 94%, 100% { transform: scaleY(0); }
+          91%, 97% { transform: scaleY(0.85); }
+        }
+        @keyframes lashDip {
+          0%, 88%, 94%, 100% { transform: translateY(0px) rotate(0deg); }
+          91%, 97% { transform: translateY(4px) rotate(3deg); }
+        }
+      </style>
+    </div>
+    
